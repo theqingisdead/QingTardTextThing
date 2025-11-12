@@ -1,0 +1,19 @@
+{
+  "name": "sign-text-lab",
+  "version": "0.3.0",
+  "description": "Local 3D sign text generator (Electron)",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder -mwl"
+  },
+  "dependencies": {
+    "fontkit": "^2.0.2",
+    "three": "^0.181.1"
+  },
+  "devDependencies": {
+    "electron": "^39.1.2",
+    "electron-builder": "^24.13.3"
+  }
+}
